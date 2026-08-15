@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperial Barber | Barbearia Premium</title>
+    <link rel="stylesheet" href="style.css?v=6.0">
+</head>
+<body>
+
+    <!-- Canvas para Partículas de Fundo -->
+    <canvas id="bg-particles"></canvas>
+
+    <!-- Tela de Intro -->
+    <div class="intro-screen" id="intro-screen">
+        <div class="intro-content" id="intro-btn">
+            <h1>IMPERIAL BARBER</h1>
+            <p>Clique em qualquer lugar para entrar</p>
+        </div>
+        <div class="fake-cursor"></div>
+    </div>
+
+    <!-- Conteúdo Principal do Site -->
+    <div id="main-site" class="site-blurred">
+        
+        <header>
+            <div class="logo">IMPERIAL <span>BARBER</span></div>
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Tabela de Preços</a>
+                <a href="#galeria">Estilos</a>
+                <a href="#horarios">Horários</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="#agendar" class="btn-header">Agendar Horário</a>
+            </nav>
+        </header>
+
+        <!-- Banner Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">★ 5.0 (200+ Avaliações no Google)</span>
+                <h1>DOMÍNIO TÉCNICO E ESTILO SEM LIMITES</h1>
+                <p>Do clássico ao corte moderno, alinhamento perfeito e acabamento impecável.</p>
+                <a href="#agendar" class="btn-main">GARANTIR MEU HORÁRIO</a>
+            </div>
+        </section>
+
+        <!-- Seção Sobre Nossos Diferenciais -->
+        <section class="container" id="sobre">
+            <h2>EXPERIÊNCIA IMPERIAL</h2>
+            <p class="subtitulo">Muito mais que um corte de cabelo, um momento de cuidado visual completo</p>
+
+            <div class="grid-diferenciais">
+                <div class="card-diferencial">
+                    <div class="icon">✂️</div>
+                    <h3>Técnicas Avançadas</h3>
+                    <p>Barbeiros visagistas especializados nos cortes mais modernos do mercado.</p>
+                </div>
+                <div class="card-diferencial">
+                    <div class="icon">🍹</div>
+                    <h3>Open Bar Exclusivo</h3>
+                    <p>Cerveja gelada e café espresso cortesia durante o seu atendimento.</p>
+                </div>
+                <div class="card-diferencial">
+                    <div class="icon">🎮</div>
+                    <h3>Espaço Lounge</h3>
+                    <p>Ambiente climatizado com videogame e Wi-Fi de alta velocidade para relaxar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabela de Preços e Serviços -->
+        <section class="container-alt" id="servicos">
+            <h2>TABELA DE SERVIÇOS & PREÇOS</h2>
+            <p class="subtitulo">Transparência e qualidade premium para a sua rotina</p>
+
+            <div class="tabela-precos">
+                <div class="item-preco">
+                    <div>
+                        <h4>Corte de Cabelo Premium</h4>
+                        <p>Incluso lavagem, finalização com pomada e alinhamento do pezinho.</p>
+                    </div>
+                    <span class="valor">R$ 50,00</span>
+                </div>
+                <div class="item-preco">
+                    <div>
+                        <h4>Barboterapia & Toalha Quente</h4>
+                        <p>Modelagem completa de barba com hidratação e terapia de relaxamento.</p>
+                    </div>
+                    <span class="valor">R$ 45,00</span>
+                </div>
+                <div class="item-preco destaque">
+                    <div>
+                        <h4>Combo Imperial (Cabelo + Barba)</h4>
+                        <p>Experiência completa com desconto exclusivo e serviço vip.</p>
+                    </div>
+                    <span class="valor">R$ 80,00</span>
+                </div>
+                <div class="item-preco">
+                    <div>
+                        <h4>Pigmentação / Camuflagem de Grisalhos</h4>
+                        <p>Disfarce natural de falhas ou fios brancos.</p>
+                    </div>
+                    <span class="valor">R$ 35,00</span>
+                </div>
+                <div class="item-preco">
+                    <div>
+                        <h4>Sobrancelha Navalhada</h4>
+                        <p>Design masculino preciso mantendo a naturalidade.</p>
+                    </div>
+                    <span class="valor">R$ 15,00</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria de Cortes Atualizada -->
+        <section class="container" id="galeria">
+            <h2>MODELOS E ESTILOS DE CORTE</h2>
+            <p class="subtitulo">Escolha o estilo ideal para o seu perfil e agende seu horário</p>
+
+            <div class="grid-servicos">
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/d0/4a/5a/d04a5ac6dc6398b0a5f52075ca1c04ee.webp" alt="Degradê Texturizado" class="img-card">
+                    <h3>Degradê Texturizado</h3>
+                    <p>Corte moderno com transição suave e topo texturizado para dar volume natural.</p>
+                    <button class="btn-card">Agendar Este Estilo</button>
+                </div>
+                <div class="card">
+                    <img src="https://cortevibe.com.br/wp-content/uploads/2025/10/a-professional-studio-photograph-of-a-yo_MhpzVUq7QdK2kG8TSWFY1g_CRv4zeQOQJyCIbRs9o7XNQ_11zon-1-768x1152.jpg" alt="Buzz Cut / Militar" class="img-card">
+                    <h3>Buzz Cut / Militar</h3>
+                    <p>Estilo minimalista, limpo e prático com acabamento alinhado nas laterais.</p>
+                    <button class="btn-card">Agendar Este Estilo</button>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/564x/03/e4/c4/03e4c490257b26fe1484a53d7c7c6ac7.jpg" alt="Corte Perfilado & Barba" class="img-card">
+                    <h3>Corte Perfilado & Barba</h3>
+                    <p>Alinhamento preciso de barba com navalhado e corte adaptado ao formato do rosto.</p>
+                    <button class="btn-card">Agendar Este Estilo</button>
+                </div>
+                <div class="card">
+                    <img src="https://th.bing.com/th/id/R.830d78e69eaac89bba76125d3d4598e3?rik=wfgxsYzQxMHECQ&riu=http%3a%2f%2fdicasdecabelo.com.br%2fwp-content%2fuploads%2f2023%2f09%2fcorte-de-cabelo-masculino-cacheado17.jpg&ehk=si%2bWY9wAf9ydc3zDi8WOMBc9F9I4vPwqevcFkgK7N0Y%3d&risl=&pid=ImgRaw&r=0" alt="Corte Cacheado / Americano" class="img-card">
+                    <h3>Corte Cacheado / Americano</h3>
+                    <p>Degradê lateral destacando o volume natural e os cachos definidos no topo.</p>
+                    <button class="btn-card">Agendar Este Estilo</button>
+                </div>
+                <div class="card">
+                    <img src="https://homensquesecuidam.com/wp-content/uploads/2020/08/taper-corte-masculino-curto-2021-h-1024x1024.jpg" alt="Taper Fade Curto" class="img-card">
+                    <h3>Taper Fade Curto</h3>
+                    <p>Acabamento discreto na nuca e patilhas, mantendo um visual sofisticado e curto.</p>
+                    <button class="btn-card">Agendar Este Estilo</button>
+                </div>
+                <div class="card">
+                    <img src="https://homensquesecuidam.com/wp-content/uploads/2018/10/sidepart-a-cortes-de-cabelo-masculino-2019-homens-que-se-cuidam-por-juan-alves-f-600x600.jpg" alt="Side Part / Social Clássico" class="img-card">
+                    <h3>Side Part / Social Clássico</h3>
+                    <p>Corte penteado para o lado com risca marcada, ideal para um estilo alinhado e formal.</p>
+                    <button class="btn-card">Agendar Este Estilo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horários de Funcionamento e Localização -->
+        <section class="container-alt" id="horarios">
+            <div class="grid-info">
+                <div class="box-info">
+                    <h3>⏰ Horário de Atendimento</h3>
+                    <ul class="lista-horarios">
+                        <li><span>Segunda-feira:</span> <strong>Fechado</strong></li>
+                        <li><span>Terça a Sexta:</span> <strong>09:00h às 20:00h</strong></li>
+                        <li><span>Sábado:</span> <strong>08:00h às 19:00h</strong></li>
+                        <li><span>Domingo:</span> <strong>09:00h às 13:00h</strong></li>
+                    </ul>
+                </div>
+                <div class="box-info">
+                    <h3>📍 Localização & Contato</h3>
+                    <p class="endereco">Avenida Principal, 1000 - Centro</p>
+                    <p class="contato-item">📞 WhatsApp: (11) 99999-9999</p>
+                    <p class="contato-item">✉️ E-mail: contato@imperialbarber.com</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-card mt-15">Abrir no GPS / Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avaliações dos Clientes -->
+        <section class="avaliacoes-section" id="avaliacoes">
+            <h2>O QUE NOSSOS CLIENTES DIZEM</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Atendimento impecável! O degradê ficou perfeito, com certeza voltarei sempre."</p>
+                    <p class="cliente">— Lucas Silva</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Ambiente muito massa e os caras manjam demais de barba. Nota 10!"</p>
+                    <p class="cliente">— Gabriel Souza</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Melhor barbearia da região. Agendamento rápido e resultado excelente."</p>
+                    <p class="cliente">— Matheus Lima</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="cta-final" id="agendar">
+            <h2>PRONTO PARA RENOVAR SEU VISUAL?</h2>
+            <p>Garanta seu horário com nossos melhores profissionais em poucos cliques.</p>
+            <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" class="btn-main">AGENDAR PELO WHATSAPP</a>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Imperial Barber. Todos os direitos reservados.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
